@@ -16,7 +16,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         document.querySelector(this.getAttribute('href')).scrollIntoView({
             behavior: 'smooth'
         });
-        // Close mobile menu if open
+
         const menu = document.getElementById('mobile-menu');
         if (!menu.classList.contains('hidden')) {
             menu.classList.add('hidden');
